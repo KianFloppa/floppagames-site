@@ -14,9 +14,9 @@ CHECKED = "2026-12-04"          # the day the statuses below were last checked; 
 NAME = "Floppa Games"
 TITLE = "Floppa Games – every KianFloppa game and where it stands"
 DESC = ("Every Floppa game by KianFloppa and where it stands: Floppa Mining is out and free, Floppaland comes to "
-        "Early Access on 4 January 2027, the rest are on hold.")
+        "Early Access on 4 January 2027, Floppa Bedwars is cancelled but still playable, the rest are on hold.")
 
-# status: out / soon / hold
+# status: out / soon / hold / cancelled (Kian 2026-12-04: Floppa Bedwars is cancelled, still playable, servers stay online)
 GAMES = [
     {"id": "mining", "name": "Floppa Mining", "status": "out", "badge": "Out now · free to play",
      "text": "Dig for treasure, upgrade your tools, hatch pets and trade with friends on multiplayer servers. "
@@ -49,7 +49,7 @@ GAMES = [
     {"id": "odyssey", "name": "Floppa Odyssey", "status": "hold", "note": "Paid game, no release date",
      "text": "A 3D platformer with worlds behind magic paintings and Golden Shrimp to win back.",
      "url": "https://odyssey.floppaland.com/"},
-    {"id": "bedwars", "name": "Floppa Bedwars", "status": "hold", "note": "Free",
+    {"id": "bedwars", "name": "Floppa Bedwars", "status": "cancelled", "note": "Free · no more updates, still playable, the servers stay online",
      "text": "Blocky team battles: protect your bed, collect resources, buy gear and break the other beds.",
      "url": "https://floppabedwars.pages.dev/"},
     {"id": "aim", "name": "Floppa Aim", "status": "hold", "note": "Free in your browser",
@@ -120,11 +120,11 @@ def feature(g):
 </article>"""
 
 
-def card(g):
+def card(g, badge="On hold"):
     return f"""<article class="card" id="{g['id']}">
   <a href="{E(g['url'])}" target="_blank" rel="noopener"><img src="/assets/games/{g['id']}.jpg" width="960" height="540" alt="{E(g['name'])} screenshot" loading="lazy"></a>
   <div class="ctext">
-    <p class="badge hold">On hold</p>
+    <p class="badge hold">{E(badge)}</p>
     <h3><a href="{E(g['url'])}" target="_blank" rel="noopener">{E(g['name'])}</a></h3>
     <p>{E(g['text'])}</p>
     <p class="note">{E(g['note'])}</p>
@@ -154,8 +154,9 @@ def checked_text():
 
 
 def index():
-    out = [g for g in GAMES if g["status"] != "hold"]
+    out = [g for g in GAMES if g["status"] in ("out", "soon")]
     hold = [g for g in GAMES if g["status"] == "hold"]
+    gone = [g for g in GAMES if g["status"] == "cancelled"]
     return head(TITLE, DESC, "/", ld()) + f"""
 <body>
 <header class="top">
@@ -169,6 +170,13 @@ def index():
   <p class="lead">Work on these games is paused for now. Their websites stay up, and the free ones can still be played.</p>
   <div class="grid">
 {chr(10).join(card(g) for g in hold)}
+  </div>
+</section>
+<section class="hold" aria-labelledby="gone-h">
+  <h2 id="gone-h">Cancelled</h2>
+  <p class="lead">No more updates for these. They stay playable, and their servers stay online.</p>
+  <div class="grid">
+{chr(10).join(card(g, "Cancelled") for g in gone)}
   </div>
 </section>
 <p class="checked">Status checked on {checked_text()}.</p>
@@ -214,7 +222,8 @@ def main():
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {HOST}/sitemap.xml\n")
     lines = [f"# {NAME}", "", f"> {DESC}", "", f"Status checked on {CHECKED}.", ""]
     for g in GAMES:
-        status = {"out": g.get("badge", ""), "soon": g.get("badge", ""), "hold": "On hold · " + g.get("note", "")}[g["status"]]
+        status = {"out": g.get("badge", ""), "soon": g.get("badge", ""), "hold": "On hold · " + g.get("note", ""),
+                  "cancelled": "Cancelled · " + g.get("note", "")}[g["status"]]
         lines.append(f"- [{g['name']}]({game_url(g)}): {status}. {g['text']}")
     write("llms.txt", "\n".join(lines) + "\n")
     print("built: index.html, 404.html, sitemap.xml, robots.txt, llms.txt (%d games)" % len(GAMES))
