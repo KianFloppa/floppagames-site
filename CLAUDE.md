@@ -1,0 +1,6 @@
+# Claude instructions for floppagames-site
+Read SECURITY.md and README.md first. Edit tools/build.py (the GAMES list), run `python3 tools/build.py`, run
+`python3 tools/seo_check.py .`, then commit the generated pages. `git pull` before `git push`.
+Kian's order: Floppa Mining first (out now), Floppaland second (coming, wishlist), the rest "on hold", until he says
+otherwise. Never name or compare with other games' titles (own games, own words). Pictures: real in-game shots,
+no "Server: offline". No emoji or symbol glyphs in the page.

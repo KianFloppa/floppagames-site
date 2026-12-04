@@ -1,0 +1,17 @@
+# Floppa Games
+
+> Every Floppa game by KianFloppa and where it stands: Floppa Mining is out and free, Floppaland comes to Early Access on 4 January 2027, the rest are on hold.
+
+Status checked on 2026-12-04.
+
+- [Floppa Mining](https://floppamining.com/): Out now · free to play. Dig for treasure, upgrade your tools, hatch pets and trade with friends on multiplayer servers. Play it in your browser, on Windows with the Floppa Launcher or on Android.
+- [Floppaland](https://floppaland.com/): Coming 4 January 2027 · paid game. Island life and adventure: build up your village, fish, craft, explore the islands and fight their bosses. Early Access on the Epic Games Store from 4 January 2027; the full release on Epic and Steam is planned for 4 July 2027.
+- [Floppa Felony](https://felony.floppaland.com/): On hold · Free public test. Cops and robbers in an open world: break out of prison, rob stores and trains, outrun the police.
+- [Floppa Mystery](https://floppamystery.pages.dev/): On hold · Free open beta. A murder mystery with Floppas: one murderer, one detective, everyone else innocent.
+- [Floppa Kart](https://kart.floppaland.com/): On hold · Paid game, no release date. Arcade kart racing: drift for boosts, grab items, race alone, in split screen or online.
+- [Floppa Party](https://party.floppaland.com/): On hold · Paid game, no release date. A party board game: roll the dice, collect Coins and Shrimps and play minigames with up to 4 players.
+- [Floppatopia](https://floppatopia.floppaland.com/): On hold · Paid game, no release date. A team RPG with a world map, an inn, real battles and your own characters.
+- [Floppa Odyssey](https://odyssey.floppaland.com/): On hold · Paid game, no release date. A 3D platformer with worlds behind magic paintings and Golden Shrimp to win back.
+- [Floppa Bedwars](https://floppabedwars.pages.dev/): On hold · Free. Blocky team battles: protect your bed, collect resources, buy gear and break the other beds.
+- [Floppa Aim](https://floppaaim.pages.dev/): On hold · Free in your browser. An aim trainer with modes like Gridshot, Flick and Tracking, scores saved on your Floppa account.
+- [Floppa Rivals](https://flopparivals.pages.dev/): On hold · Free in your browser. An arena shooter with a revolver and a knife: two hits and you're out.

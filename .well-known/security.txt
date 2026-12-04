@@ -1,0 +1,6 @@
+# Security contact for floppagames.pages.dev (RFC 9116). Please report problems privately first.
+Contact: mailto:kianebusiness@proton.me
+Expires: 2027-11-14T00:00:00.000Z
+Preferred-Languages: en, de
+Policy: https://floppaland.com/security/
+Canonical: https://floppagames.pages.dev/.well-known/security.txt
