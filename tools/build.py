@@ -10,7 +10,7 @@ import datetime, html, json, os
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOST = "https://floppagames.pages.dev"
-CHECKED = "2026-12-04"          # the day the statuses below were last checked; change it with them
+CHECKED = "2026-12-08"          # the day the statuses below were last checked; change it with them
 NAME = "Floppa Games"
 TITLE = "Floppa Games – every KianFloppa game and where it stands"
 DESC = ("Every Floppa game by KianFloppa and where it stands: Floppa Mining is out and free, Floppaland comes to "
