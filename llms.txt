@@ -5,7 +5,7 @@
 Status checked on 2026-12-04.
 
 - [Floppa Mining](https://floppamining.com/): Out now · free to play. Dig for treasure, upgrade your tools, hatch pets and trade with friends on multiplayer servers. Play it in your browser, on Windows with the Floppa Launcher or on Android.
-- [Floppaland](https://floppaland.com/): Coming 4 January 2027 · paid game. Island life and adventure: build up your village, fish, craft, explore the islands and fight their bosses. Early Access on the Epic Games Store from 4 January 2027; the full release on Epic and Steam is planned for July 2027.
+- [Floppaland](https://floppaland.com/): Coming 4 January 2027 · paid game. Island life at your own pace: build up your village, fish, farm, craft and sail out to new islands. Early Access on the Epic Games Store from 4 January 2027; the full release on Epic and Steam is planned for July 2027.
 - [Floppa Felony](https://felony.floppaland.com/): On hold · Free public test. Cops and robbers in an open world: break out of prison, rob stores and trains, outrun the police.
 - [Floppa Mystery](https://floppamystery.pages.dev/): On hold · Free open beta. A murder mystery with Floppas: one murderer, one detective, everyone else innocent.
 - [Floppa Kart](https://kart.floppaland.com/): On hold · Paid game, no release date. Arcade kart racing: drift for boosts, grab items, race alone, in split screen or online.

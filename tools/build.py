@@ -25,7 +25,7 @@ GAMES = [
                ("Download", "https://floppamining.com/download/", False),
                ("Website", "https://floppamining.com/", False)]},
     {"id": "floppaland", "name": "Floppaland", "status": "soon", "badge": "Coming 4 January 2027 · paid game",
-     "text": "Island life and adventure: build up your village, fish, craft, explore the islands and fight their bosses. "
+     "text": "Island life at your own pace: build up your village, fish, farm, craft and sail out to new islands. "
              "Early Access on the Epic Games Store from 4 January 2027; the full release on Epic and Steam is planned "
              "for July 2027.",
      "links": [("Wishlist on Epic", "https://store.epicgames.com/p/floppaland-e0fab9", True),
