@@ -4,30 +4,33 @@
 Edit GAMES below (status, text, links), run `python3 tools/build.py`, then commit the generated files
 (index.html, 404.html, sitemap.xml, llms.txt, robots.txt). Kian's order (2026-12-04): Floppa Mining first
 (the finished game), Floppaland second (coming, wishlist), every other game "on hold".
-Pictures: assets/games/<id>.jpg, 960x540, real in-game shots (no text cards, no "Server: offline").
+Pictures (redesign 2026-12-11, Kian: "minimal and dark like the others", only real promo art): Floppa Mining
+shows its official key art (assets/games/mining-keyart*.jpg, from floppamining.com's press kit, the one on IGDB),
+Floppaland its official logo (assets/games/floppaland-logo.png, from floppaland.com's press kit). The other games
+have no promo art yet, so they are shown as text only; no in-game screenshots on this page.
 """
 import datetime, html, json, os
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOST = "https://floppagames.pages.dev"
-CHECKED = "2026-12-08"          # the day the statuses below were last checked; change it with them
+CHECKED = "2026-12-11"          # the day the statuses below were last checked; change it with them
 NAME = "Floppa Games"
-TITLE = "Floppa Games – every KianFloppa game and where it stands"
-DESC = ("Every Floppa game by KianFloppa and where it stands: Floppa Mining is out and free, Floppaland comes to "
-        "Early Access on 4 January 2027, Floppa Bedwars is cancelled but still playable, the rest are on hold.")
+TITLE = "Floppa Games – every KianFloppa game project and where it stands"
+DESC = ("Every game project by KianFloppa and where it stands: Floppa Mining is out and free, Floppaland comes to "
+        "Early Access on 4 January 2027, the rest are on hold.")
 
 # status: out / soon / hold / cancelled (Kian 2026-12-04: Floppa Bedwars is cancelled, still playable, servers stay online)
 GAMES = [
-    {"id": "mining", "name": "Floppa Mining", "status": "out", "badge": "Out now · free to play",
+    {"id": "mining", "name": "Floppa Mining", "status": "out", "badge": "Out now, free to play",
      "text": "Dig for treasure, upgrade your tools, hatch pets and trade with friends on multiplayer servers. "
              "Play it in your browser, on Windows with the Floppa Launcher or on Android.",
      "links": [("Play in your browser", "https://floppamining.com/play/", True),
                ("Download", "https://floppamining.com/download/", False),
                ("Website", "https://floppamining.com/", False)]},
-    {"id": "floppaland", "name": "Floppaland", "status": "soon", "badge": "Coming 4 January 2027 · paid game",
-     "text": "Island life at your own pace: build up your village, fish, farm, craft and sail out to new islands. "
-             "Early Access on the Epic Games Store from 4 January 2027; the full release on Epic and Steam is planned "
-             "for July 2027.",
+    {"id": "floppaland", "name": "Floppaland", "status": "soon", "badge": "Early Access on 4 January 2027",
+     "text": "Island life at your own pace: build your village, fish, farm, craft and sail to new islands. "
+             "Early Access on the Epic Games Store from 4 January 2027, the full release on Epic and Steam is "
+             "planned for July 2027.",
      "links": [("Wishlist on Epic", "https://store.epicgames.com/p/floppaland-e0fab9", True),
                ("Wishlist on Steam", "https://store.steampowered.com/app/5575140/Floppaland/", True),
                ("Website", "https://floppaland.com/", False)]},
@@ -66,8 +69,8 @@ BING = '<meta name="msvalidate.01" content="9A0A752A0233CA00ADC194C65C154B3F">'
 FOOTER = """<footer class="kff">
 <div class="kff-c">© <span>2026</span> KianFloppa · Floppa Games</div>
 <div class="kff-l"><a href="https://mein.online-impressum.de/kianfloppa/" target="_blank" rel="noopener">Legal imprint</a><a href="https://floppaland.com/privacy/">Privacy policy</a><a href="https://floppaland.com/contact/">Contact</a><a href="https://floppaland.com/presskit/">Press kit</a><a href="https://floppaland.com/accessibility/">Accessibility</a><a href="https://floppaland.com/security/">Security</a></div>
-<div class="kff-s"><span>My sites:</span><a href="https://kianfloppa.pages.dev" target="_blank" rel="noopener">KianFloppa</a><a href="https://floppaland.com/">Floppaland</a><a href="https://felony.floppaland.com" target="_blank" rel="noopener">Floppa Felony</a><a href="https://floppamining.com" target="_blank" rel="noopener">Floppa Mining</a></div>
-<div class="kff-o">Official addresses (anything else is not me): floppaland.com · kianfloppa.pages.dev · felony.floppaland.com · floppamining.com · <a href="https://kianfloppa.pages.dev/domains/">all addresses</a></div>
+<div class="kff-s"><span>My sites:</span><a href="https://kianfloppa.pages.dev" target="_blank" rel="noopener">KianFloppa</a><a href="https://floppaland.com/">Floppaland</a><a href="https://felony.floppaland.com" target="_blank" rel="noopener">Floppa Felony</a><a href="https://floppamining.com" target="_blank" rel="noopener">Floppa Mining</a><a href="https://thefinals-data.pages.dev" target="_blank" rel="noopener">FINALS DATA</a></div>
+<div class="kff-o">Official addresses (anything else is not me): floppaland.com · kianfloppa.pages.dev · felony.floppaland.com · floppamining.com · thefinals-data.pages.dev · <a href="https://kianfloppa.pages.dev/domains/">all addresses</a></div>
 </footer>"""
 
 
@@ -91,7 +94,7 @@ def head(title, desc, path, extra=""):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2b6cb0">
+<meta name="theme-color" content="#0d0e12">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="stylesheet" href="/assets/site.css?v={ver('assets/site.css')}">
 {BING}
@@ -109,8 +112,15 @@ def buttons(links):
 
 
 def feature(g):
+    if g["id"] == "mining":
+        art = ('<a class="art key" href="https://floppamining.com/" target="_blank" rel="noopener">'
+               '<img src="/assets/games/mining-keyart.jpg" srcset="/assets/games/mining-keyart-640.jpg 640w, /assets/games/mining-keyart.jpg 1280w" '
+               'sizes="(min-width: 900px) 640px, 100vw" width="1280" height="720" alt="Floppa Mining key art: the official logo over the first island" fetchpriority="high"></a>')
+    else:
+        art = ('<a class="art logo-art %s" href="%s" target="_blank" rel="noopener"><img src="/assets/games/%s-logo.png" width="900" height="266" alt="%s logo" loading="eager"></a>'
+               % (g["id"], E(game_url(g)), g["id"], E(g["name"])))
     return f"""<article class="feature {g['status']}" id="{g['id']}">
-  <img src="/assets/games/{g['id']}.jpg" width="960" height="540" alt="{E(g['name'])} screenshot" loading="eager">
+  {art}
   <div class="ftext">
     <p class="badge {g['status']}">{E(g['badge'])}</p>
     <h2>{E(g['name'])}</h2>
@@ -121,15 +131,10 @@ def feature(g):
 
 
 def card(g, badge="On hold"):
-    return f"""<article class="card" id="{g['id']}">
-  <a href="{E(g['url'])}" target="_blank" rel="noopener"><img src="/assets/games/{g['id']}.jpg" width="960" height="540" alt="{E(g['name'])} screenshot" loading="lazy"></a>
-  <div class="ctext">
-    <p class="badge hold">{E(badge)}</p>
-    <h3><a href="{E(g['url'])}" target="_blank" rel="noopener">{E(g['name'])}</a></h3>
-    <p>{E(g['text'])}</p>
-    <p class="note">{E(g['note'])}</p>
-  </div>
-</article>"""
+    return f"""<a class="row" id="{g['id']}" href="{E(g['url'])}" target="_blank" rel="noopener">
+  <span class="rtext"><h3>{E(g['name'])}</h3><span class="desc">{E(g['text'])}</span></span>
+  <span class="rnote">{E(g['note'])}</span>
+</a>"""
 
 
 def game_url(g):
@@ -141,7 +146,9 @@ def ld():
     for i, g in enumerate(GAMES, 1):
         items.append({"@type": "ListItem", "position": i, "item": {
             "@type": "VideoGame", "name": g["name"], "url": game_url(g), "description": g["text"],
-            "image": f"{HOST}/assets/games/{g['id']}.jpg", "author": {"@type": "Person", "name": "KianFloppa"}}})
+            "author": {"@type": "Person", "name": "KianFloppa"}}})
+        if g["id"] == "mining":
+            items[-1]["item"]["image"] = f"{HOST}/assets/games/mining-keyart.jpg"
     data = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": HOST + "/"},
             {"@context": "https://schema.org", "@type": "ItemList", "name": "Floppa games by KianFloppa",
              "numberOfItems": len(GAMES), "itemListElement": items}]
@@ -161,21 +168,19 @@ def index():
 <body>
 <header class="top">
   <h1 class="logo">Floppa Games</h1>
-  <p class="tag">Every game by KianFloppa and where it stands.</p>
+  <p class="tag">Every game project by KianFloppa and where it stands.</p>
 </header>
 <main>
 {chr(10).join(feature(g) for g in out)}
-<section class="hold" aria-labelledby="hold-h">
-  <h2 id="hold-h">On hold</h2>
-  <p class="lead">Work on these games is paused for now. Their websites stay up, and the free ones can still be played.</p>
-  <div class="grid">
+<section class="list" aria-labelledby="hold-h">
+  <div class="lhead"><h2 id="hold-h">On hold</h2><p>Work is paused. The websites stay up, and the free ones can still be played.</p></div>
+  <div class="rows">
 {chr(10).join(card(g) for g in hold)}
   </div>
 </section>
-<section class="hold" aria-labelledby="gone-h">
-  <h2 id="gone-h">Cancelled</h2>
-  <p class="lead">No more updates for these. They stay playable, and their servers stay online.</p>
-  <div class="grid">
+<section class="list" aria-labelledby="gone-h">
+  <div class="lhead"><h2 id="gone-h">Cancelled</h2><p>No more updates. Still playable, the servers stay online.</p></div>
+  <div class="rows">
 {chr(10).join(card(g, "Cancelled") for g in gone)}
   </div>
 </section>
@@ -194,7 +199,7 @@ def page404():
   <p class="logo"><a href="/">Floppa Games</a></p>
   <p class="tag">This page does not exist.</p>
 </header>
-<main><p class="lead"><a class="btn main" href="/">All Floppa games</a></p></main>
+<main><p class="center"><a class="btn main" href="/">All game projects</a></p></main>
 {FOOTER}
 </body>
 </html>

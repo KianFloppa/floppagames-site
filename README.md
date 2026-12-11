@@ -20,9 +20,12 @@ Then commit the generated files and push (`git pull` first). Cloudflare Pages bu
 **When a game's status changes**, change its entry in `GAMES` (status `out` / `soon` / `hold`, badge or note, text,
 links) and `CHECKED` (the date the statuses were checked), run the build, commit.
 
-- `assets/games/<id>.jpg`: 960x540 in-game shots, one per game (from each game's own site; real gameplay, no text
-  cards, no "Server: offline"). A new game needs one.
-- `assets/og.jpg`: the share picture (1200x630), made from those shots; redo it when the first two games change.
+- Look (redesign 2026-12-11, Kian: "minimal and dark like the others", "ugly non promo images"): dark page, gold accent,
+  Fredoka headings. Only official promo art is shown: Floppa Mining's key art (`assets/games/mining-keyart.jpg` and
+  `-640.jpg`, from floppamining.com's press kit, the same picture as on IGDB) and Floppaland's logo
+  (`assets/games/floppaland-logo.png`, from floppaland.com's press kit). Games without promo art are text rows only:
+  no in-game screenshots on this page. When a game gets real promo art, it can get a picture again.
+- `assets/og.jpg`: the share picture (1200x630), cut from Floppa Mining's key art.
 - `assets/site.css`, `assets/fonts/` (Fredoka Bold, OFL), `favicon.png` (the KianFloppa icon).
 
 ## Files that must stay
