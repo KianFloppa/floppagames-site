@@ -150,7 +150,7 @@ def ld():
         if g["id"] == "mining":
             items[-1]["item"]["image"] = f"{HOST}/assets/games/mining-keyart.jpg"
     data = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": HOST + "/"},
-            {"@context": "https://schema.org", "@type": "ItemList", "name": "Floppa games by KianFloppa",
+            {"@context": "https://schema.org", "@type": "ItemList", "name": "Game projects by KianFloppa",
              "numberOfItems": len(GAMES), "itemListElement": items}]
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
 
