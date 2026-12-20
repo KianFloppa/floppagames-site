@@ -1,0 +1,21 @@
+
+/* 2026-12-20 (Kian): Floppaland has the same thick one-line title logo as Floppa Mining now; both logos look the same
+   in the game switcher of every Floppa site, with a colour dot per game. */
+.lg-main,.lg-mining{font-family:"Fredoka Logo","Sniglet",system-ui,sans-serif;font-weight:800;text-transform:uppercase;color:#ffd23f;-webkit-text-stroke:.1em #2a1a08;paint-order:stroke fill;text-shadow:0 .07em 0 rgba(0,0,0,.5);letter-spacing:.01em}
+.brandmenu a b .lg-main,.brandmenu a b .lg-mining{font-size:24px}
+@media (max-width:480px){.brandmenu a b .lg-main,.brandmenu a b .lg-mining{font-size:21px}}
+.brandmenu a>span.bm-ic{width:12px;height:12px;border-radius:50%;justify-self:center;align-self:center;font-size:0}
+/* 2026-12-20 (Kian): one game switcher list on every Floppa site; the coming soon games fold away under one
+   "Coming soon" row (a <details>), open by default only on a coming soon game's own site. Made by
+   KianFloppa/floppagames-site tools/game_switcher.py: change the list there and run it on every site. */
+.brandmenu details.bm-fold{display:flex;flex-direction:column;gap:2px;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+.brandmenu details.bm-fold>summary::after,.brandmenu details.bm-fold>summary::before{content:none!important;display:none!important}
+.brandmenu details.bm-fold>summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;margin:6px 0 2px!important;padding:10px 10px 8px 13px!important;border:0!important;border-top:1px solid rgba(255,255,255,.08)!important;border-radius:0;background:none!important;box-shadow:none!important;font:700 11px system-ui,sans-serif!important;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#a9c1cc);user-select:none}
+.brandmenu .bm-fold>summary::-webkit-details-marker{display:none}
+.brandmenu .bm-fold>summary em{font-style:normal;font-weight:700;font-size:11px;letter-spacing:0;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.08);color:#d6e2ea}
+.brandmenu .bm-fold>summary .bm-chev{margin-left:auto;transition:transform .2s}
+.brandmenu .bm-fold[open]>summary .bm-chev{transform:rotate(180deg)}
+.brandmenu .bm-fold>summary:hover,.brandmenu .bm-fold>summary:focus-visible{color:#ffd65c}
+.brandmenu .bm-fold>summary:focus-visible{outline:2px solid #ffd65c;outline-offset:-2px;border-radius:8px}
+.brandmenu .bm-fold>a{transition-delay:0s!important}
+html.a11y-nofx .brandmenu .bm-fold>summary .bm-chev{transition:none}
