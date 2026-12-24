@@ -39,7 +39,7 @@ UI galleries, test pages, 404. Pagination (`/updates/page/2/`) may stay indexabl
 | `manifest.webmanifest` | Sites that can be installed as an app |
 | `.well-known/security.txt` | See SECURITY.md |
 | Structured data (JSON-LD) | Home: `WebSite` + `Person` (KianFloppa). Game sites: `VideoGame`. Update posts: `BlogPosting` (headline, date, image, author). Subpages: `BreadcrumbList` (Home › Section › Page; floppaland.com adds it automatically in `build_seo.py`). Must be valid JSON; only facts that are true |
-| Footer "My sites" | Links to every KianFloppa site (shared footer). A new site gets added to all footers, every `llms.txt` "All sites" line and the KianFloppa hub |
+| Footer "All my sites" | Every footer links to https://kianfloppa.pages.dev/domains/ (no list of sites in footers, Kian 2026-12-24). A new site gets added to `functions/api/domains.js` in kianfloppa-site, every `llms.txt` "All sites" line and the KianFloppa hub |
 
 ## 3. Telling search engines
 
@@ -60,7 +60,7 @@ layout without heavy background art, and pages that work without waiting for API
 - [ ] Section 1 complete on the page; `python3 tools/seo_check.py` shows no MUST FIX
 - [ ] Page is in the generated sitemap (or is noindex on purpose)
 - [ ] Linked from at least one existing page (menu, hub, wiki or footer); no orphan pages
-- [ ] New site: robots.txt, sitemap, llms.txt, IndexNow key + workflow, Search Console + Bing, footer on all sites, KianFloppa hub
+- [ ] New site: robots.txt, sitemap, llms.txt, IndexNow key + workflow, Search Console + Bing, /domains/ list in kianfloppa-site, KianFloppa hub
 - [ ] Website history line added
 
 ## 6. Status (14 Nov 2026, evening)

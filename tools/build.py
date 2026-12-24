@@ -68,9 +68,7 @@ BING = '<meta name="msvalidate.01" content="9A0A752A0233CA00ADC194C65C154B3F">'
 
 FOOTER = """<footer class="kff">
 <div class="kff-c">© <span>2026</span> KianFloppa · Floppa Games</div>
-<div class="kff-l"><a href="https://mein.online-impressum.de/kianfloppa/" target="_blank" rel="noopener">Legal imprint</a><a href="https://floppaland.com/privacy/">Privacy policy</a><a href="https://floppaland.com/contact/">Contact</a><a href="https://floppaland.com/presskit/">Press kit</a><a href="https://floppaland.com/accessibility/">Accessibility</a><a href="https://floppaland.com/security/">Security</a></div>
-<div class="kff-s"><span>My sites:</span><a href="https://kianfloppa.pages.dev" target="_blank" rel="noopener">KianFloppa</a><a href="https://floppaland.com/">Floppaland</a><a href="https://felony.floppaland.com" target="_blank" rel="noopener">Floppa Felony</a><a href="https://floppamining.com" target="_blank" rel="noopener">Floppa Mining</a><a href="https://thefinals-data.pages.dev" target="_blank" rel="noopener">FINALS DATA</a><a href="https://floppaboost.pages.dev" target="_blank" rel="noopener">Floppa Boost</a><a href="https://floppastreamchat.pages.dev" target="_blank" rel="noopener">Floppa StreamChat</a></div>
-<div class="kff-o">Official addresses (anything else is not me): floppaland.com · kianfloppa.pages.dev · felony.floppaland.com · floppamining.com · thefinals-data.pages.dev · <a href="https://kianfloppa.pages.dev/domains/">all addresses</a></div>
+<div class="kff-l"><a href="https://mein.online-impressum.de/kianfloppa/" target="_blank" rel="noopener">Legal imprint</a><a href="https://floppaland.com/privacy/">Privacy policy</a><a href="https://floppaland.com/contact/">Contact</a><a href="https://floppaland.com/presskit/">Press kit</a><a href="https://floppaland.com/accessibility/">Accessibility</a><a href="https://floppaland.com/security/">Security</a><a href="https://kianfloppa.pages.dev/domains/">All my sites</a></div>
 </footer>"""
 
 
