@@ -185,6 +185,7 @@ def index():
 <p class="checked">Status checked on {checked_text()}.</p>
 </main>
 {FOOTER}
+<script src="/now/count.js" defer></script>
 </body>
 </html>
 """
@@ -199,6 +200,7 @@ def page404():
 </header>
 <main><p class="center"><a class="btn main" href="/">All game projects</a></p></main>
 {FOOTER}
+<script src="/now/count.js" defer></script>
 </body>
 </html>
 """
